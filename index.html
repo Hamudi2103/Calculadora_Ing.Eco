@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Ingeniería Económica</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="calculator-container">
+        <div class="calculator-screen">
+            <div id="operation-preview" class="preview">Ingeniería Económica Mode</div>
+            <div id="current-display" class="display">0</div>
+        </div>
+
+        <div class="calculator-buttons">
+            <button class="btn btn-clear" onclick="clearScreen()">C</button>
+            <button class="btn btn-operator" onclick="appendOperator('/')">÷</button>
+            <button class="btn btn-operator" onclick="appendOperator('*')">×</button>
+            <button class="btn btn-operator" onclick="deleteLast()">⌫</button>
+            <button class="btn btn-variable" title="Tasa de Interés Efectiva (i%)">i %</button>
+            <button class="btn btn-variable" title="Número de Periodos (n)">n</button>
+
+            <button class="btn" onclick="appendNumber('7')">7</button>
+            <button class="btn" onclick="appendNumber('8')">8</button>
+            <button class="btn" onclick="appendNumber('9')">9</button>
+            <button class="btn btn-operator" onclick="appendOperator('-')">-</button>
+            <button class="btn btn-finance" title="Futuro dado un Presente (Interés Compuesto)">F / P</button>
+            <button class="btn btn-finance" title="Presente dado un Futuro (Descuento)">P / F</button>
+
+            <button class="btn" onclick="appendNumber('4')">4</button>
+            <button class="btn" onclick="appendNumber('5')">5</button>
+            <button class="btn" onclick="appendNumber('6')">6</button>
+            <button class="btn btn-operator" onclick="appendOperator('+')">+</button>
+            <button class="btn btn-finance" title="Presente dado una Anualidad (Valor Actual de Serie)">P / A</button>
+            <button class="btn btn-finance" title="Futuro dado una Anualidad (Fondo de Amortización)">F / A</button>
+
+            <button class="btn" onclick="appendNumber('1')">1</button>
+            <button class="btn" onclick="appendNumber('2')">2</button>
+            <button class="btn" onclick="appendNumber('3')">3</button>
+            <button class="btn btn-equal" onclick="calculate()">=</button>
+            <button class="btn btn-finance" title="Anualidad dada una Recuperación de Capital">A / P</button>
+            <button class="btn btn-finance" title="Anualidad dado un Futuro">A / F</button>
+
+            <button class="btn btn-zero" onclick="appendNumber('0')">0</button>
+            <button class="btn" onclick="appendNumber('.')">.</button>
+            <button class="btn btn-finance btn-gradient" title="Presente dado un Gradiente Lineal">P / G</button>
+            <button class="btn btn-finance btn-gradient" title="Anualidad dada un Gradiente Lineal">A / G</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
